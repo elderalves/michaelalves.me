@@ -1,0 +1,40 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# WordPress local runtime artifacts
+wp-config.php
+wp-content/debug.log
+wp-content/cache/
+wp-content/uploads/cache/
+wp-content/uploads/wc-logs/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/backup-db/
+
+# Local backup/migration artifacts
+wp-snapshots/
+*.sql
+*.sql.gz
+
+# Theme-local dependency/build artifacts
+wp-content/themes/michaelalves/node_modules/
+wp-content/themes/michaelalves/.sass-cache/
+
+# Optional local compose override
+docker-compose.override.yml
